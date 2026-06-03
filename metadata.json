@@ -1,0 +1,6 @@
+{
+  "name": "Polla Mundialista",
+  "description": "Quiniela y porra interactiva para el Mundial de la FIFA 2026, abarcando desde fase de grupos hasta la final con cálculos y llaves automáticas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
